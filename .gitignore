@@ -30,3 +30,9 @@
 *.exe
 *.out
 *.app
+
+# Jetbrains
+*.idea
+
+# Built stuff
+cmake-build-debug/*
